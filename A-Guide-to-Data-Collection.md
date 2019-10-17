@@ -1,3 +1,6 @@
 # A Guide to Data Collection
 
-TODO
+Things to address: 
+- Where to find extra data
+- Permissions around using scraped data
+- Things to watchout for
