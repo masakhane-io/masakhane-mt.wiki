@@ -1,4 +1,4 @@
-# A Guide to Data Collection
+# Guide to Data Collection
 
 Things to address: 
 - Where to find extra data
